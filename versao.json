@@ -1,0 +1,23 @@
+{
+    "version":  "0.2.51",
+    "news":  [
+                 "Modo foto na tecla P, jogando sozinho: o jogo para, a tela fica limpa e a câmera vai para onde você quiser",
+                 "Segure o botão direito para se defender com quase toda arma de mão: cada uma segura uma parte do dano",
+                 "As mochilas aliviam o peso, e circuitos, Jaqueta Tática, Servomotor e Exotraje carregam mais"
+             ],
+    "engine":  {
+                   "godot":  "ed1daf0bf",
+                   "libgodotsteam.windows.template_release.x86_64.dll":  "176a0cc3b9c8e0f29c58126a98f0ed28eb772d0c859aaa8f894011bd54c94873",
+                   "steam_api64.dll":  "8de54d32508e216c9135b8bf025749243d44e404c1c22a8e5fe35acecabe7a9c"
+               },
+    "content":  {
+                    "file":  "Wildrust-0.2.51.pck",
+                    "bytes":  35652604,
+                    "sha256":  "f7dc86bc66ca3899d6d76e1ec615343db62e05c5471804378cd125e5b8cf9a2f"
+                },
+    "full":  {
+                 "file":  "Wildrust.zip",
+                 "bytes":  73716886,
+                 "sha256":  "0125153d868f84c27f7cb556304eabc461e3bf3ccaee26659bd857d3dd477c3b"
+             }
+}
